@@ -99,7 +99,7 @@ function initNavbarScroll() {
 function initScrollAnimations() {
     // Seleciona todos os elementos que devem ter animação
     const animatedElements = document.querySelectorAll(
-        '.service-card, .about-card, .cta-card, .section-header'
+        '.service-card, .about-card, .cta-card, .section-header, .step-card, .faq-item'
     );
 
     // Configura o Intersection Observer
